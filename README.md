@@ -14,7 +14,7 @@
 
 ### 🔭 What I'm working on
 
-- **[Dein School](#-featured-capstone-dein-school)**: school management platform for Tamil Nadu schools. I'm the #2 contributor (187 commits, 47 merged PRs)
+- **[Dein School](#-featured-capstone-dein-school)**: school management platform for Tamil Nadu schools.(187 commits, 47 merged PRs)
 - **[rc-physics-twin](https://github.com/Sujay-197/rc-physics-twin)**: physics digital twin for 1/10-scale RC cars (C++ SlipX dynamics core + Unity twin)
 - **[GridSense](https://github.com/Sujay-197/GridSense)**: indoor Wi-Fi/cellular coverage surveys on Android, positioned by step-counting dead reckoning instead of GPS
 
