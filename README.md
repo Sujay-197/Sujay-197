@@ -23,7 +23,7 @@
 
 ### 🐝 Featured: Hivy
 
-> *Campus product (private repo), lead developer.* React + Expo + Supabase monorepo, TypeScript + PostgreSQL, on Cloudflare Pages.
+> *Campus product, lead developer. Public beta: [landing page and Android download](https://sujay-197.github.io/hivy_tensor/) ([repo](https://github.com/Sujay-197/hivy_tensor)).* React + Expo + Supabase monorepo, TypeScript + PostgreSQL, on Cloudflare Pages.
 
 Campus news at Amrita is scattered across WhatsApp groups and Instagram pages. Hivy puts it in one place you can search, and a Super Admin approves every club event and post before students see it.
 
@@ -52,7 +52,7 @@ What I built:
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Hivy** (private) | Approved campus events, hackathons and Team Finder for Amrita students | React · Expo · Supabase |
+| [Hivy](https://sujay-197.github.io/hivy_tensor/) | Approved campus events, hackathons and Team Finder for Amrita students | React · Expo · Supabase |
 | [rc-physics-twin](https://github.com/Sujay-197/rc-physics-twin) | Physics digital twin for RC cars | C++ · Unity |
 | [GridSense](https://github.com/Sujay-197/GridSense) | Dead-reckoning indoor coverage survey app | Kotlin · Android |
 | [campus_fleet_man_unity](https://github.com/Sujay-197/campus_fleet_man_unity) | Agent-based, demand-responsive campus bus sim, benchmarked against fixed routes | C# · Unity |
