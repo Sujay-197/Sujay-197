@@ -14,9 +14,24 @@
 
 ### 🔭 What I'm working on
 
+- **[Hivy](#-featured-hivy)**: the campus app for Amrita students: approved events, hackathons, club posts and a Team Finder (253 commits, 133 merged PRs)
 - **[Dein School](#-featured-capstone-dein-school)**: school management platform for Tamil Nadu schools.(187 commits, 47 merged PRs)
 - **[rc-physics-twin](https://github.com/Sujay-197/rc-physics-twin)**: physics digital twin for 1/10-scale RC cars (C++ SlipX dynamics core + Unity twin)
 - **[GridSense](https://github.com/Sujay-197/GridSense)**: indoor Wi-Fi/cellular coverage surveys on Android, positioned by step-counting dead reckoning instead of GPS
+
+---
+
+### 🐝 Featured: Hivy
+
+> *Campus product (private repo), lead developer.* React + Expo + Supabase monorepo, TypeScript + PostgreSQL, on Cloudflare Pages.
+
+Campus news at Amrita is scattered across WhatsApp groups and Instagram pages. Hivy puts it in one place you can search, and a Super Admin approves every club event and post before students see it.
+
+What I built:
+- **Three apps, one codebase**: student web app, a backoffice for Club Admins and Super Admins, and an Expo mobile app for iOS and Android with push notifications
+- **Trust built into the database**: an approval workflow for events, posts and their edits, all through Postgres RPC functions. RLS keeps each club's drafts private, and access-matrix integration tests check every table as each role
+- **Student features**: Home feed, search, club follows, a campus map, teacher directory, and a **Team Finder** for hackathons that shows contact details only to teammates who were accepted
+- **Platform**: Microsoft sign-in limited to `amrita.edu` accounts, text moderation, in-app and push notifications, an admin analytics dashboard, a design system with tokens and shared Radix components, plus Lighthouse budgets and Playwright end-to-end tests run before every push
 
 ---
 
@@ -37,6 +52,7 @@ What I built:
 
 | Project | What it is | Stack |
 |---|---|---|
+| **Hivy** (private) | Approved campus events, hackathons and Team Finder for Amrita students | React · Expo · Supabase |
 | [rc-physics-twin](https://github.com/Sujay-197/rc-physics-twin) | Physics digital twin for RC cars | C++ · Unity |
 | [GridSense](https://github.com/Sujay-197/GridSense) | Dead-reckoning indoor coverage survey app | Kotlin · Android |
 | [campus_fleet_man_unity](https://github.com/Sujay-197/campus_fleet_man_unity) | Agent-based, demand-responsive campus bus sim, benchmarked against fixed routes | C# · Unity |
